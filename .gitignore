@@ -1,0 +1,21 @@
+# Ignore env files
+.env
+.env.*
+
+# Python venv
+venv/
+*/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# Secrets or config
+*.db
+*.sqlite3
+
+# Logs
+*.log
